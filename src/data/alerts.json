@@ -1,0 +1,334 @@
+{
+  "kpis": {
+    "events": {
+      "value": 1240000,
+      "spark": [
+        9.1,
+        9.8,
+        10.4,
+        9.9,
+        11.2,
+        11.8,
+        12.4
+      ]
+    },
+    "steppedUp": {
+      "value": 3912,
+      "spark": [
+        3120,
+        3380,
+        3290,
+        3610,
+        3540,
+        3780,
+        3912
+      ]
+    },
+    "declined": {
+      "value": 611,
+      "spark": [
+        402,
+        455,
+        438,
+        521,
+        498,
+        566,
+        611
+      ]
+    },
+    "openAlerts": {
+      "value": 18,
+      "delta": 5,
+      "spark": [
+        9,
+        11,
+        10,
+        14,
+        12,
+        13,
+        18
+      ]
+    },
+    "onHold": {
+      "value": 482300,
+      "holds": 3,
+      "spark": [
+        120000,
+        95000,
+        210500,
+        188000,
+        301000,
+        266400,
+        482300
+      ]
+    }
+  },
+  "alerts": [
+    {
+      "id": "A-2291",
+      "risk": 0.94,
+      "type": "Agent ring",
+      "subject": "AG-Z-221",
+      "links": "41 wallets",
+      "source": "Network",
+      "ageMin": 6,
+      "status": "new",
+      "area": "Jatrabari",
+      "caseId": "A-2291"
+    },
+    {
+      "id": "A-2288",
+      "risk": 0.88,
+      "type": "Device farm",
+      "subject": "DV-7Q3",
+      "links": "12 wallets",
+      "source": "Local",
+      "ageMin": 14,
+      "status": "new",
+      "area": "Jatrabari",
+      "caseId": "A-2288"
+    },
+    {
+      "id": "A-2285",
+      "risk": 0.81,
+      "type": "SIM swap",
+      "subject": "019•••7316",
+      "links": "new SIM, 1 acct",
+      "source": "Local",
+      "ageMin": 22,
+      "status": "review",
+      "area": "Gazipur",
+      "caseId": "A-2285"
+    },
+    {
+      "id": "A-2283",
+      "risk": 0.67,
+      "type": "Mule wallet",
+      "subject": "W-1043",
+      "links": "flagged by B",
+      "source": "Registry",
+      "ageMin": 61,
+      "status": "review",
+      "area": "Jatrabari",
+      "caseId": "A-2291"
+    },
+    {
+      "id": "A-2280",
+      "risk": 0.79,
+      "type": "Account takeover",
+      "subject": "W-2290",
+      "links": "new device + PIN reset",
+      "source": "Local",
+      "ageMin": 74,
+      "status": "new",
+      "area": "Mirpur",
+      "caseId": null
+    },
+    {
+      "id": "A-2279",
+      "risk": 0.74,
+      "type": "Agent ring",
+      "subject": "AG-N-077",
+      "links": "17 wallets",
+      "source": "Network",
+      "ageMin": 118,
+      "status": "review",
+      "area": "Narayanganj",
+      "caseId": null
+    },
+    {
+      "id": "A-2276",
+      "risk": 0.72,
+      "type": "Device farm",
+      "subject": "DV-3R1",
+      "links": "8 wallets",
+      "source": "Local",
+      "ageMin": 131,
+      "status": "review",
+      "area": "Gazipur",
+      "caseId": null
+    },
+    {
+      "id": "A-2274",
+      "risk": 0.69,
+      "type": "SIM swap",
+      "subject": "018•••5502",
+      "links": "new SIM, 2 accts",
+      "source": "Network",
+      "ageMin": 170,
+      "status": "review",
+      "area": "Mirpur",
+      "caseId": null
+    },
+    {
+      "id": "A-2270",
+      "risk": 0.66,
+      "type": "Mule wallet",
+      "subject": "W-1988",
+      "links": "flagged by C",
+      "source": "Registry",
+      "ageMin": 196,
+      "status": "review",
+      "area": "Narayanganj",
+      "caseId": null
+    },
+    {
+      "id": "A-2268",
+      "risk": 0.63,
+      "type": "Account takeover",
+      "subject": "W-0751",
+      "links": "3 devices in 1 h",
+      "source": "Local",
+      "ageMin": 242,
+      "status": "review",
+      "area": "Jatrabari",
+      "caseId": null
+    },
+    {
+      "id": "A-2265",
+      "risk": 0.61,
+      "type": "Agent ring",
+      "subject": "AG-M-310",
+      "links": "9 wallets",
+      "source": "Local",
+      "ageMin": 301,
+      "status": "review",
+      "area": "Mirpur",
+      "caseId": null
+    },
+    {
+      "id": "A-2261",
+      "risk": 0.58,
+      "type": "Device farm",
+      "subject": "DV-8T6",
+      "links": "6 wallets",
+      "source": "Local",
+      "ageMin": 356,
+      "status": "review",
+      "area": "Gazipur",
+      "caseId": null
+    },
+    {
+      "id": "A-2259",
+      "risk": 0.57,
+      "type": "SIM swap",
+      "subject": "017•••1190",
+      "links": "new SIM, 1 acct",
+      "source": "Local",
+      "ageMin": 412,
+      "status": "held",
+      "area": "Narayanganj",
+      "caseId": null
+    },
+    {
+      "id": "A-2255",
+      "risk": 0.55,
+      "type": "Mule wallet",
+      "subject": "W-2731",
+      "links": "flagged by B",
+      "source": "Registry",
+      "ageMin": 488,
+      "status": "held",
+      "area": "Mirpur",
+      "caseId": null
+    },
+    {
+      "id": "A-2252",
+      "risk": 0.53,
+      "type": "Account takeover",
+      "subject": "W-3360",
+      "links": "PIN reset abroad",
+      "source": "Local",
+      "ageMin": 547,
+      "status": "review",
+      "area": "Gazipur",
+      "caseId": null
+    },
+    {
+      "id": "A-2249",
+      "risk": 0.52,
+      "type": "Agent ring",
+      "subject": "AG-G-019",
+      "links": "6 wallets",
+      "source": "Network",
+      "ageMin": 603,
+      "status": "review",
+      "area": "Gazipur",
+      "caseId": null
+    },
+    {
+      "id": "A-2246",
+      "risk": 0.51,
+      "type": "Device farm",
+      "subject": "DV-1J2",
+      "links": "5 wallets",
+      "source": "Local",
+      "ageMin": 668,
+      "status": "review",
+      "area": "Jatrabari",
+      "caseId": null
+    },
+    {
+      "id": "A-2243",
+      "risk": 0.5,
+      "type": "SIM swap",
+      "subject": "019•••4402",
+      "links": "new SIM, 1 acct",
+      "source": "Local",
+      "ageMin": 721,
+      "status": "review",
+      "area": "Mirpur",
+      "caseId": null
+    }
+  ],
+  "incoming": [
+    {
+      "id": "A-2292",
+      "risk": 0.83,
+      "type": "Agent ring",
+      "subject": "AG-Z-221",
+      "links": "+6 wallets",
+      "source": "Network",
+      "ageMin": 0,
+      "status": "new",
+      "area": "Jatrabari",
+      "caseId": "A-2291"
+    },
+    {
+      "id": "A-2293",
+      "risk": 0.71,
+      "type": "SIM swap",
+      "subject": "017•••6635",
+      "links": "new SIM, 1 acct",
+      "source": "Local",
+      "ageMin": 0,
+      "status": "new",
+      "area": "Mirpur",
+      "caseId": null
+    },
+    {
+      "id": "A-2294",
+      "risk": 0.76,
+      "type": "Mule wallet",
+      "subject": "W-1131",
+      "links": "flagged by C",
+      "source": "Registry",
+      "ageMin": 0,
+      "status": "new",
+      "area": "Sayedabad",
+      "caseId": null
+    },
+    {
+      "id": "A-2295",
+      "risk": 0.64,
+      "type": "Account takeover",
+      "subject": "W-3022",
+      "links": "new device + PIN reset",
+      "source": "Local",
+      "ageMin": 0,
+      "status": "new",
+      "area": "Gazipur",
+      "caseId": null
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "m1", "sender": "017•••4821", "time": "2m", "lang": "bn", "verdict": "scam",
+    "text": "আপনার অ্যাকাউন্ট ২৪ ঘণ্টার মধ্যে ব্লক হয়ে যাবে। এখনই কাস্টমার কেয়ারকে আপনার কোডটি বলুন।",
+    "category": "OTP request · fake customer care",
+    "reasons": ["Asks for your code (OTP)", "Threatens to block your account", "Real providers never ask for codes"],
+    "highlights": ["ব্লক হয়ে যাবে", "কোডটি বলুন"],
+    "hash": "hmac:7e1f…c09a"
+  },
+  {
+    "id": "m2", "sender": "Prize Desk", "time": "1h", "lang": "bn", "verdict": "scam",
+    "text": "অভিনন্দন! আপনি ২৫,০০০ টাকা জিতেছেন। দাবি করতে এই লিংকে ক্লিক করুন: paymnt-bd-gift.top",
+    "category": "Prize lure · look-alike link",
+    "reasons": ["Prize you never entered", "Link imitates a payment app"],
+    "highlights": ["২৫,০০০ টাকা জিতেছেন", "paymnt-bd-gift.top"],
+    "hash": "hmac:2a90…5be4"
+  },
+  {
+    "id": "m3", "sender": "Amma", "time": "3h", "lang": "bn-Latn", "verdict": "safe",
+    "text": "Bazar theke dim ana, ar ektu dhonia pata. Rate e khichuri.",
+    "category": "Family", "reasons": [], "highlights": []
+  },
+  {
+    "id": "m4", "sender": "HR Team", "time": "Yesterday", "lang": "en", "verdict": "risky",
+    "text": "Part-time job, Tk 3,000/day. Like videos from home. Pay Tk 500 registration on WhatsApp to start today.",
+    "category": "Job lure · upfront fee",
+    "reasons": ["Pays far more than the work is worth", "Asks for a fee before any work", "Moves you to WhatsApp"],
+    "highlights": ["Tk 3,000/day", "Pay Tk 500 registration"],
+    "hash": "hmac:c513…08de"
+  },
+  {
+    "id": "m5", "sender": "Karim Store", "time": "Yesterday", "lang": "bn", "verdict": "safe",
+    "text": "আপনার বাকি ১,২৪০ টাকা পরিশোধ হয়েছে। ধন্যবাদ।",
+    "category": "Shop", "reasons": [], "highlights": []
+  },
+  {
+    "id": "m6", "sender": "018•••6650", "time": "Yesterday", "lang": "bn-Latn", "verdict": "scam",
+    "text": "Bhai bhul kore apnar number e 5,000 taka pathiye felechi. Please ei number e ferot pathan, ami gorib manush.",
+    "category": "Wrong-send refund trick",
+    "reasons": ["Claims money was sent to you by mistake", "Asks you to send it to a different number", "Check your real balance first; providers reverse real mistakes"],
+    "highlights": ["bhul kore", "ei number e ferot pathan"],
+    "hash": "hmac:91b7…e233"
+  },
+  {
+    "id": "m7", "sender": "Inst-A (demo)", "time": "Mon", "lang": "en", "verdict": "safe",
+    "text": "Cash Out Tk 2,500 at agent 01•••3317 successful. Fee Tk 46.25. Balance Tk 7,863.40. TrxID 9KQ7M2XP.",
+    "category": "Provider receipt", "reasons": [], "highlights": []
+  },
+  {
+    "id": "m8", "sender": "019•••2207", "time": "Mon", "lang": "bn", "verdict": "scam",
+    "text": "আপনার সিম কার্ড ফোরজি তে আপগ্রেড করতে ১ চাপুন। না করলে আজ রাতে সিম বন্ধ হয়ে যাবে।",
+    "category": "SIM-swap pretext",
+    "reasons": ["Operators don't upgrade SIMs by asking you to press keys", "Deadline pressure: 'tonight'", "A SIM swap lets them receive your codes"],
+    "highlights": ["১ চাপুন", "সিম বন্ধ হয়ে যাবে"],
+    "hash": "hmac:4f02…a6c1"
+  },
+  {
+    "id": "m9", "sender": "Tuhin", "time": "Mon", "lang": "bn", "verdict": "safe",
+    "text": "দোস্ত, কাল সকাল ১০টায় মিরপুর ১০ এ দেখা হবে।",
+    "category": "Friend", "reasons": [], "highlights": []
+  },
+  {
+    "id": "m10", "sender": "016•••9034", "time": "Sun", "lang": "bn-Latn", "verdict": "risky",
+    "text": "Apni ki Dhaka te thaken? Ekta business opportunity ase, 7 dine double profit. Details er jonno WhatsApp korun.",
+    "category": "Investment lure",
+    "reasons": ["Promises to double money in a week", "Unknown sender", "Moves you to WhatsApp"],
+    "highlights": ["7 dine double profit"],
+    "hash": "hmac:60ea…1f47"
+  },
+  {
+    "id": "m11", "sender": "Udoy Coaching", "time": "Sun", "lang": "bn", "verdict": "safe",
+    "text": "আগামী শনিবার মডেল টেস্ট। মাসিক বেতন ১৫ তারিখের মধ্যে জমা দিন।",
+    "category": "Coaching centre", "reasons": [], "highlights": []
+  },
+  {
+    "id": "m12", "sender": "018•••2140", "time": "Sat", "lang": "en", "verdict": "scam",
+    "text": "Your parcel is held at customs. Pay Tk 1,150 clearance fee within 12 hours: bd-post-track.help",
+    "category": "Parcel fee · look-alike link",
+    "reasons": ["You weren't expecting a parcel", "Look-alike tracking link", "Short deadline"],
+    "highlights": ["Pay Tk 1,150 clearance fee", "bd-post-track.help"],
+    "hash": "hmac:b8d3…7704"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "height": 8811,
+  "nodes": [
+    { "id": "A", "name": "Institution A", "kind": "MFS", "sync": "4s ago", "latency": 38, "uptime": "99.98%" },
+    { "id": "B", "name": "Institution B", "kind": "Bank", "sync": "6s ago", "latency": 52, "uptime": "99.95%" },
+    { "id": "C", "name": "Institution C", "kind": "MFS", "sync": "3s ago", "latency": 41, "uptime": "99.97%" },
+    { "id": "R", "name": "Regulator", "kind": "Node", "sync": "2s ago", "latency": 29, "uptime": "100%" }
+  ],
+  "offlineHeight": 8790
+}

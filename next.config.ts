@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
+// Static export: the Round 1 mockup has no server. Every screen is prerendered HTML + JSON.
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  trailingSlash: true,
+  images: { unoptimized: true },
   turbopack: {
     rules: {
       "*.css": {

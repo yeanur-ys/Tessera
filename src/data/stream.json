@@ -1,0 +1,11 @@
+{
+  "spawnPerSecond": 16,
+  "speed": [70, 120],
+  "gates": [
+    { "id": "onboard", "label": "ONBOARD", "at": 0.12, "stepUp": 0.02, "decline": 0.003, "base": { "passed": 102311, "stepped": 211, "declined": 34 } },
+    { "id": "login", "label": "LOGIN", "at": 0.3, "stepUp": 0.025, "decline": 0.002, "base": { "passed": 488902, "stepped": 1140, "declined": 96 } },
+    { "id": "add", "label": "ADD MONEY", "at": 0.48, "stepUp": 0.02, "decline": 0.002, "base": { "passed": 141220, "stepped": 402, "declined": 41 } },
+    { "id": "send", "label": "SEND", "at": 0.66, "stepUp": 0.035, "decline": 0.004, "base": { "passed": 392004, "stepped": 1871, "declined": 302 } },
+    { "id": "cashout", "label": "CASH-OUT", "at": 0.84, "stepUp": 0.045, "decline": 0.008, "strict": true, "base": { "passed": 119840, "stepped": 288, "declined": 138 } }
+  ]
+}

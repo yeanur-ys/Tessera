@@ -1,0 +1,472 @@
+{
+  "axis": {
+    "from": 480,
+    "to": 1200
+  },
+  "disputes": [
+    {
+      "id": "D-118",
+      "entry": 8796,
+      "status": "open",
+      "filed": "2 Dec, 16:40",
+      "via": "C",
+      "area": "Mirpur 11",
+      "filer": "Shop owner (grocery)",
+      "category": "mule wallet",
+      "conf": "med",
+      "quote": "My shop wallet was flagged. I sell groceries; many customers pay me every day.",
+      "evidence": [
+        "Flagged by Institution C on 30 Nov for 'many senders in one day'",
+        "Wallet age: 3 years 4 months",
+        "Senders in 7 days: 412, median Tk 180, 96% within 3 km of Mirpur 11",
+        "Largest single payment: Tk 640",
+        "No cash-out within 1 h of receiving money in 30 days"
+      ],
+      "flows": {
+        "shop": {
+          "label": "D-118 · shop wallet",
+          "series": [
+            {
+              "t": 514,
+              "amount": 45,
+              "dir": "in"
+            },
+            {
+              "t": 518,
+              "amount": 560,
+              "dir": "in"
+            },
+            {
+              "t": 524,
+              "amount": 410,
+              "dir": "in"
+            },
+            {
+              "t": 532,
+              "amount": 45,
+              "dir": "in"
+            },
+            {
+              "t": 537,
+              "amount": 415,
+              "dir": "in"
+            },
+            {
+              "t": 542,
+              "amount": 650,
+              "dir": "in"
+            },
+            {
+              "t": 557,
+              "amount": 45,
+              "dir": "in"
+            },
+            {
+              "t": 568,
+              "amount": 85,
+              "dir": "in"
+            },
+            {
+              "t": 577,
+              "amount": 265,
+              "dir": "in"
+            },
+            {
+              "t": 590,
+              "amount": 275,
+              "dir": "in"
+            },
+            {
+              "t": 599,
+              "amount": 270,
+              "dir": "in"
+            },
+            {
+              "t": 616,
+              "amount": 655,
+              "dir": "in"
+            },
+            {
+              "t": 628,
+              "amount": 45,
+              "dir": "in"
+            },
+            {
+              "t": 635,
+              "amount": 55,
+              "dir": "in"
+            },
+            {
+              "t": 650,
+              "amount": 40,
+              "dir": "in"
+            },
+            {
+              "t": 658,
+              "amount": 415,
+              "dir": "in"
+            },
+            {
+              "t": 664,
+              "amount": 90,
+              "dir": "in"
+            },
+            {
+              "t": 679,
+              "amount": 480,
+              "dir": "in"
+            },
+            {
+              "t": 690,
+              "amount": 85,
+              "dir": "in"
+            },
+            {
+              "t": 696,
+              "amount": 60,
+              "dir": "in"
+            },
+            {
+              "t": 701,
+              "amount": 85,
+              "dir": "in"
+            },
+            {
+              "t": 711,
+              "amount": 640,
+              "dir": "in"
+            },
+            {
+              "t": 721,
+              "amount": 160,
+              "dir": "in"
+            },
+            {
+              "t": 733,
+              "amount": 125,
+              "dir": "in"
+            },
+            {
+              "t": 738,
+              "amount": 45,
+              "dir": "in"
+            },
+            {
+              "t": 750,
+              "amount": 70,
+              "dir": "in"
+            },
+            {
+              "t": 754,
+              "amount": 640,
+              "dir": "in"
+            },
+            {
+              "t": 768,
+              "amount": 100,
+              "dir": "in"
+            },
+            {
+              "t": 779,
+              "amount": 40,
+              "dir": "in"
+            },
+            {
+              "t": 791,
+              "amount": 165,
+              "dir": "in"
+            },
+            {
+              "t": 799,
+              "amount": 415,
+              "dir": "in"
+            },
+            {
+              "t": 808,
+              "amount": 570,
+              "dir": "in"
+            },
+            {
+              "t": 815,
+              "amount": 45,
+              "dir": "in"
+            },
+            {
+              "t": 829,
+              "amount": 345,
+              "dir": "in"
+            },
+            {
+              "t": 846,
+              "amount": 655,
+              "dir": "in"
+            },
+            {
+              "t": 860,
+              "amount": 650,
+              "dir": "in"
+            },
+            {
+              "t": 865,
+              "amount": 410,
+              "dir": "in"
+            },
+            {
+              "t": 878,
+              "amount": 180,
+              "dir": "in"
+            },
+            {
+              "t": 883,
+              "amount": 235,
+              "dir": "in"
+            },
+            {
+              "t": 888,
+              "amount": 60,
+              "dir": "in"
+            },
+            {
+              "t": 902,
+              "amount": 85,
+              "dir": "in"
+            },
+            {
+              "t": 911,
+              "amount": 130,
+              "dir": "in"
+            },
+            {
+              "t": 917,
+              "amount": 655,
+              "dir": "in"
+            },
+            {
+              "t": 930,
+              "amount": 655,
+              "dir": "in"
+            },
+            {
+              "t": 947,
+              "amount": 135,
+              "dir": "in"
+            },
+            {
+              "t": 953,
+              "amount": 415,
+              "dir": "in"
+            },
+            {
+              "t": 959,
+              "amount": 220,
+              "dir": "in"
+            },
+            {
+              "t": 969,
+              "amount": 190,
+              "dir": "in"
+            },
+            {
+              "t": 986,
+              "amount": 270,
+              "dir": "in"
+            },
+            {
+              "t": 999,
+              "amount": 120,
+              "dir": "in"
+            },
+            {
+              "t": 1006,
+              "amount": 85,
+              "dir": "in"
+            },
+            {
+              "t": 1010,
+              "amount": 75,
+              "dir": "in"
+            },
+            {
+              "t": 1023,
+              "amount": 45,
+              "dir": "in"
+            },
+            {
+              "t": 1040,
+              "amount": 220,
+              "dir": "in"
+            },
+            {
+              "t": 1057,
+              "amount": 160,
+              "dir": "in"
+            },
+            {
+              "t": 1064,
+              "amount": 410,
+              "dir": "in"
+            },
+            {
+              "t": 1078,
+              "amount": 260,
+              "dir": "in"
+            },
+            {
+              "t": 1092,
+              "amount": 9800,
+              "dir": "out",
+              "note": "to wholesaler (Kawran Bazar)"
+            },
+            {
+              "t": 1093,
+              "amount": 560,
+              "dir": "in"
+            },
+            {
+              "t": 1102,
+              "amount": 195,
+              "dir": "in"
+            },
+            {
+              "t": 1119,
+              "amount": 345,
+              "dir": "in"
+            },
+            {
+              "t": 1125,
+              "amount": 190,
+              "dir": "in"
+            },
+            {
+              "t": 1133,
+              "amount": 265,
+              "dir": "in"
+            },
+            {
+              "t": 1142,
+              "amount": 95,
+              "dir": "in"
+            },
+            {
+              "t": 1158,
+              "amount": 655,
+              "dir": "in"
+            },
+            {
+              "t": 1170,
+              "amount": 180,
+              "dir": "in"
+            }
+          ]
+        },
+        "mule": {
+          "label": "W-1043 · confirmed mule (A-2291)",
+          "series": [
+            {
+              "t": 602,
+              "amount": 25000,
+              "dir": "in"
+            },
+            {
+              "t": 604,
+              "amount": 49500,
+              "dir": "in"
+            },
+            {
+              "t": 606,
+              "amount": 18750,
+              "dir": "in"
+            },
+            {
+              "t": 609,
+              "amount": 74000,
+              "dir": "out",
+              "note": "cash-out AG-Z-221"
+            },
+            {
+              "t": 611,
+              "amount": 32400,
+              "dir": "in"
+            },
+            {
+              "t": 614,
+              "amount": 41200,
+              "dir": "in"
+            },
+            {
+              "t": 617,
+              "amount": 50000,
+              "dir": "out",
+              "note": "cash-out AG-Z-221"
+            },
+            {
+              "t": 619,
+              "amount": 18150,
+              "dir": "in"
+            },
+            {
+              "t": 624,
+              "amount": 59000,
+              "dir": "out",
+              "note": "cash-out AG-Z-221"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D-119",
+      "entry": 8803,
+      "status": "new",
+      "filed": "Today, 09:05",
+      "via": "A",
+      "area": "Jatrabari",
+      "filer": "Student",
+      "category": "mule wallet",
+      "conf": "high",
+      "quote": "Someone asked to use my wallet for a scholarship payment. I didn't know it was a scam.",
+      "evidence": [
+        "Received Tk 48,200 from 3 senders in 12 min",
+        "Cashed out Tk 47,000 at AG-Z-221 within 20 min",
+        "Wallet opened 26 days ago"
+      ]
+    },
+    {
+      "id": "D-116",
+      "entry": 8800,
+      "status": "evidence",
+      "filed": "1 Dec, 12:18",
+      "via": "A",
+      "area": "Gazipur",
+      "filer": "Garment-factory supervisor",
+      "category": "device farm",
+      "conf": "med",
+      "quote": "Our office phone pays salary advances to 14 workers. That's why many wallets use it.",
+      "evidence": [
+        "14 wallets on one device in 24 h",
+        "All wallets are 6+ months old",
+        "Payments go out, not in"
+      ]
+    },
+    {
+      "id": "D-112",
+      "entry": 8792,
+      "status": "upheld",
+      "filed": "29 Nov, 18:30",
+      "via": "A",
+      "area": "Narayanganj",
+      "filer": "Wallet holder",
+      "category": "mule wallet",
+      "conf": "med",
+      "quote": "I only received money from my cousin.",
+      "evidence": [
+        "9 senders, none in contacts",
+        "Cash-out within 8 min, 6 times in 2 days"
+      ],
+      "decision": {
+        "by": "Regulator",
+        "reason": "Pattern matches mule behaviour; no supporting documents provided."
+      }
+    }
+  ]
+}

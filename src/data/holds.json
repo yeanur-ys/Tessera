@@ -1,0 +1,150 @@
+{
+  "timeboxMinutes": 30,
+  "demoSpeed": 60,
+  "holds": [
+    {
+      "id": "H-314",
+      "case": "A-2291",
+      "status": "draft",
+      "sent": null,
+      "from": "W-1043",
+      "branches": [
+        {
+          "inst": "A",
+          "to": "W-1077 → AG-Z-221",
+          "amount": 47250,
+          "outcome": "held",
+          "note": 0.42,
+          "pkt": 1.9
+        },
+        {
+          "inst": "B",
+          "to": "hmac:3fa9…(B)",
+          "amount": 185000,
+          "outcome": "held",
+          "note": 0.38,
+          "pkt": 1.6
+        },
+        {
+          "inst": "C",
+          "to": "hmac:6b2e…(C) → cash-out",
+          "amount": 62400,
+          "outcome": "cashed",
+          "note": 0.95,
+          "pkt": 0.5
+        }
+      ]
+    },
+    {
+      "id": "H-312",
+      "case": "A-2279",
+      "status": "active",
+      "sent": "08:20",
+      "from": "W-1988",
+      "branches": [
+        {
+          "inst": "B",
+          "to": "hmac:77ac…(B)",
+          "amount": 154750,
+          "outcome": "held",
+          "note": 0.4,
+          "pkt": 1.7
+        },
+        {
+          "inst": "C",
+          "to": "hmac:e902…(C)",
+          "amount": 95000,
+          "outcome": "held",
+          "note": 0.35,
+          "pkt": 1.5
+        }
+      ]
+    },
+    {
+      "id": "H-311",
+      "case": "A-2283",
+      "status": "active",
+      "sent": "08:02",
+      "from": "W-2731",
+      "branches": [
+        {
+          "inst": "A",
+          "to": "W-2731 → AG-M-310",
+          "amount": 185000,
+          "outcome": "held",
+          "note": 0.45,
+          "pkt": 2
+        }
+      ]
+    },
+    {
+      "id": "H-309",
+      "case": "A-2259",
+      "status": "active",
+      "sent": "07:55",
+      "from": "017•••1190",
+      "branches": [
+        {
+          "inst": "C",
+          "to": "hmac:10fe…(C)",
+          "amount": 47550,
+          "outcome": "held",
+          "note": 0.3,
+          "pkt": 1.6
+        },
+        {
+          "inst": "B",
+          "to": "hmac:aa41…(B) → ATM",
+          "amount": 22100,
+          "outcome": "cashed",
+          "note": 0.9,
+          "pkt": 0.45
+        }
+      ]
+    },
+    {
+      "id": "H-306",
+      "case": "A-2249",
+      "status": "expired",
+      "sent": "Yest. 22:31",
+      "from": "W-1650",
+      "branches": [
+        {
+          "inst": "A",
+          "to": "W-1650 → AG-G-019",
+          "amount": 22900,
+          "outcome": "held",
+          "note": 0.35,
+          "pkt": 1.7
+        }
+      ],
+      "result": "Time-box ended without confirmation · Tk 22,900 released"
+    },
+    {
+      "id": "H-298",
+      "case": "A-2210",
+      "status": "closed",
+      "sent": "30 Nov 12:41",
+      "from": "W-0912",
+      "branches": [
+        {
+          "inst": "B",
+          "to": "hmac:5c3b…(B)",
+          "amount": 80700,
+          "outcome": "held",
+          "note": 0.4,
+          "pkt": 1.7
+        },
+        {
+          "inst": "C",
+          "to": "hmac:c7d0…(C) → cash-out",
+          "amount": 31700,
+          "outcome": "cashed",
+          "note": 0.92,
+          "pkt": 0.5
+        }
+      ],
+      "result": "Confirmed mule · Tk 80,700 returned to 4 victims"
+    }
+  ]
+}

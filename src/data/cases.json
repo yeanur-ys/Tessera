@@ -1,0 +1,689 @@
+{
+  "cases": [
+    {
+      "id": "A-2291",
+      "type": "AGENT RING",
+      "risk": 0.94,
+      "subject": "AG-Z-221",
+      "place": "Agent: Jatrabari",
+      "opened": "Today 10:31",
+      "source": "Network",
+      "target": "W-1043",
+      "confirmLabel": "Confirm mule",
+      "stamp": "CONFIRMED MULE",
+      "categories": [
+        "mule wallet",
+        "agent ring",
+        "device farm"
+      ],
+      "why": [
+        {
+          "text": "41 wallets cashed out at one agent in 3 h",
+          "detail": "usual: 4"
+        },
+        {
+          "text": "29 wallets are less than 48 h old",
+          "detail": "opened in Jatrabari and Demra"
+        },
+        {
+          "text": "W-1043 already flagged by Institution B",
+          "detail": "registry #8806 · keyed hash match",
+          "network": true
+        },
+        {
+          "text": "6 wallets share device DV-7Q3",
+          "detail": "see case A-2288"
+        }
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "W-1043",
+            "kind": "wallet",
+            "x": 90,
+            "y": 75,
+            "label": "W-1043",
+            "note": "flagged by B"
+          },
+          {
+            "id": "W-1077",
+            "kind": "wallet",
+            "x": 90,
+            "y": 155,
+            "label": "W-1077"
+          },
+          {
+            "id": "W-1102",
+            "kind": "wallet",
+            "x": 90,
+            "y": 235,
+            "label": "W-1102"
+          },
+          {
+            "id": "W-1118",
+            "kind": "wallet",
+            "x": 90,
+            "y": 310,
+            "label": "W-1118"
+          },
+          {
+            "id": "AG-Z-221",
+            "kind": "agent",
+            "x": 290,
+            "y": 195,
+            "label": "AG-Z-221"
+          },
+          {
+            "id": "DV-7Q3",
+            "kind": "device",
+            "x": 300,
+            "y": 70,
+            "label": "DV-7Q3"
+          },
+          {
+            "id": "W-1125",
+            "kind": "wallet",
+            "x": 480,
+            "y": 50,
+            "label": "W-1125"
+          },
+          {
+            "id": "SIM-88K",
+            "kind": "sim",
+            "x": 280,
+            "y": 320,
+            "label": "SIM-88K"
+          },
+          {
+            "id": "B-acct",
+            "kind": "wallet",
+            "x": 470,
+            "y": 130,
+            "label": "hmac:3fa9…(B)",
+            "inst": "B"
+          },
+          {
+            "id": "C-wallet",
+            "kind": "wallet",
+            "x": 490,
+            "y": 270,
+            "label": "hmac:6b2e…(C)",
+            "inst": "C"
+          }
+        ],
+        "edges": [
+          [
+            "W-1043",
+            "AG-Z-221"
+          ],
+          [
+            "W-1077",
+            "AG-Z-221"
+          ],
+          [
+            "W-1102",
+            "AG-Z-221"
+          ],
+          [
+            "W-1118",
+            "AG-Z-221"
+          ],
+          [
+            "W-1043",
+            "DV-7Q3"
+          ],
+          [
+            "W-1077",
+            "DV-7Q3"
+          ],
+          [
+            "W-1125",
+            "DV-7Q3"
+          ],
+          [
+            "W-1102",
+            "SIM-88K"
+          ],
+          [
+            "W-1118",
+            "SIM-88K"
+          ],
+          [
+            "W-1043",
+            "B-acct"
+          ],
+          [
+            "AG-Z-221",
+            "C-wallet"
+          ]
+        ]
+      },
+      "timeline": [
+        {
+          "t": "10:02",
+          "text": "W-1043 receives Tk 1,85,000 from 6 senders"
+        },
+        {
+          "t": "10:09",
+          "text": "First cash-out at AG-Z-221: Tk 74,000"
+        },
+        {
+          "t": "10:15",
+          "text": "Registry match: W-1043 = entry #8806 (Institution B)"
+        },
+        {
+          "t": "10:21",
+          "text": "12 more wallets cash out at AG-Z-221"
+        },
+        {
+          "t": "10:24",
+          "text": "Engine declines Tk 59,000 cash-out from W-1043"
+        },
+        {
+          "t": "10:31",
+          "text": "Alert raised · risk 0.94"
+        }
+      ],
+      "transactions": [
+        {
+          "t": "10:02:14",
+          "from": "hmac:a3c0…(B)",
+          "to": "W-1043",
+          "amount": 25000,
+          "kind": "Send",
+          "decision": "passed"
+        },
+        {
+          "t": "10:04:40",
+          "from": "hmac:5e1d…(B)",
+          "to": "W-1043",
+          "amount": 49500,
+          "kind": "Send",
+          "decision": "passed"
+        },
+        {
+          "t": "10:06:02",
+          "from": "hmac:0b7f…(C)",
+          "to": "W-1043",
+          "amount": 18750,
+          "kind": "Send",
+          "decision": "passed"
+        },
+        {
+          "t": "10:09:31",
+          "from": "W-1043",
+          "to": "AG-Z-221",
+          "amount": 74000,
+          "kind": "Cash-out",
+          "decision": "stepped up"
+        },
+        {
+          "t": "10:11:48",
+          "from": "017•••0932",
+          "to": "W-1043",
+          "amount": 32400,
+          "kind": "Send",
+          "decision": "passed"
+        },
+        {
+          "t": "10:14:20",
+          "from": "hmac:5e1d…(B)",
+          "to": "W-1043",
+          "amount": 41200,
+          "kind": "Send",
+          "decision": "passed"
+        },
+        {
+          "t": "10:17:02",
+          "from": "W-1043",
+          "to": "AG-Z-221",
+          "amount": 50000,
+          "kind": "Cash-out",
+          "decision": "stepped up"
+        },
+        {
+          "t": "10:19:37",
+          "from": "019•••5518",
+          "to": "W-1043",
+          "amount": 18150,
+          "kind": "Send",
+          "decision": "passed"
+        },
+        {
+          "t": "10:24:09",
+          "from": "W-1043",
+          "to": "AG-Z-221",
+          "amount": 59000,
+          "kind": "Cash-out",
+          "decision": "declined"
+        }
+      ],
+      "scores": {
+        "rules": 0.9,
+        "model": 0.86,
+        "graph": 0.97,
+        "combined": 0.94
+      },
+      "hold": "H-314"
+    },
+    {
+      "id": "A-2288",
+      "type": "DEVICE FARM",
+      "risk": 0.88,
+      "subject": "DV-7Q3",
+      "place": "Device seen in: Jatrabari",
+      "opened": "Today 10:23",
+      "source": "Local",
+      "target": "DV-7Q3",
+      "confirmLabel": "Confirm device farm",
+      "stamp": "CONFIRMED FARM",
+      "categories": [
+        "device farm",
+        "mule wallet"
+      ],
+      "why": [
+        {
+          "text": "12 wallets logged in from one device in 24 h",
+          "detail": "usual: 1–2"
+        },
+        {
+          "text": "Device reports a cloned app and root access"
+        },
+        {
+          "text": "9 of 12 wallets opened within 3 days",
+          "detail": "same agent onboarded 7"
+        },
+        {
+          "text": "3 of these wallets are in case A-2291",
+          "detail": "W-1043, W-1077, W-1125"
+        }
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "DV-7Q3",
+            "kind": "device",
+            "x": 300,
+            "y": 185,
+            "label": "DV-7Q3"
+          },
+          {
+            "id": "W-1043",
+            "kind": "wallet",
+            "x": 300,
+            "y": 45,
+            "label": "W-1043"
+          },
+          {
+            "id": "W-1077",
+            "kind": "wallet",
+            "x": 415,
+            "y": 64,
+            "label": "W-1077"
+          },
+          {
+            "id": "W-1125",
+            "kind": "wallet",
+            "x": 499,
+            "y": 115,
+            "label": "W-1125"
+          },
+          {
+            "id": "W-1209",
+            "kind": "wallet",
+            "x": 530,
+            "y": 185,
+            "label": "W-1209"
+          },
+          {
+            "id": "W-1211",
+            "kind": "wallet",
+            "x": 499,
+            "y": 255,
+            "label": "W-1211"
+          },
+          {
+            "id": "W-1214",
+            "kind": "wallet",
+            "x": 415,
+            "y": 306,
+            "label": "W-1214"
+          },
+          {
+            "id": "W-1220",
+            "kind": "wallet",
+            "x": 300,
+            "y": 325,
+            "label": "W-1220"
+          },
+          {
+            "id": "W-1226",
+            "kind": "wallet",
+            "x": 185,
+            "y": 306,
+            "label": "W-1226"
+          },
+          {
+            "id": "W-1231",
+            "kind": "wallet",
+            "x": 101,
+            "y": 255,
+            "label": "W-1231"
+          },
+          {
+            "id": "W-1237",
+            "kind": "wallet",
+            "x": 70,
+            "y": 185,
+            "label": "W-1237"
+          },
+          {
+            "id": "W-1240",
+            "kind": "wallet",
+            "x": 101,
+            "y": 115,
+            "label": "W-1240"
+          },
+          {
+            "id": "W-1246",
+            "kind": "wallet",
+            "x": 185,
+            "y": 64,
+            "label": "W-1246"
+          },
+          {
+            "id": "SIM-88K",
+            "kind": "sim",
+            "x": 190,
+            "y": 185,
+            "label": "SIM-88K"
+          },
+          {
+            "id": "SIM-90D",
+            "kind": "sim",
+            "x": 410,
+            "y": 185,
+            "label": "SIM-90D"
+          }
+        ],
+        "edges": [
+          [
+            "DV-7Q3",
+            "W-1043"
+          ],
+          [
+            "DV-7Q3",
+            "W-1077"
+          ],
+          [
+            "DV-7Q3",
+            "W-1125"
+          ],
+          [
+            "DV-7Q3",
+            "W-1209"
+          ],
+          [
+            "DV-7Q3",
+            "W-1211"
+          ],
+          [
+            "DV-7Q3",
+            "W-1214"
+          ],
+          [
+            "DV-7Q3",
+            "W-1220"
+          ],
+          [
+            "DV-7Q3",
+            "W-1226"
+          ],
+          [
+            "DV-7Q3",
+            "W-1231"
+          ],
+          [
+            "DV-7Q3",
+            "W-1237"
+          ],
+          [
+            "DV-7Q3",
+            "W-1240"
+          ],
+          [
+            "DV-7Q3",
+            "W-1246"
+          ],
+          [
+            "DV-7Q3",
+            "SIM-88K"
+          ],
+          [
+            "DV-7Q3",
+            "SIM-90D"
+          ]
+        ]
+      },
+      "timeline": [
+        {
+          "t": "Yest. 21:40",
+          "text": "DV-7Q3 first seen; logs into W-1043"
+        },
+        {
+          "t": "Yest. 23:55",
+          "text": "5 more wallets log in from DV-7Q3"
+        },
+        {
+          "t": "06:12",
+          "text": "SIM-90D inserted; 6 more wallets log in"
+        },
+        {
+          "t": "09:48",
+          "text": "Cloned-app signal on DV-7Q3"
+        },
+        {
+          "t": "10:23",
+          "text": "Alert raised · risk 0.88"
+        }
+      ],
+      "transactions": [
+        {
+          "t": "09:51:02",
+          "from": "W-1209",
+          "to": "W-1043",
+          "amount": 9800,
+          "kind": "Send",
+          "decision": "passed"
+        },
+        {
+          "t": "09:53:40",
+          "from": "W-1211",
+          "to": "W-1043",
+          "amount": 9850,
+          "kind": "Send",
+          "decision": "passed"
+        },
+        {
+          "t": "09:58:11",
+          "from": "W-1214",
+          "to": "W-1077",
+          "amount": 9900,
+          "kind": "Send",
+          "decision": "stepped up"
+        },
+        {
+          "t": "10:04:27",
+          "from": "W-1220",
+          "to": "W-1077",
+          "amount": 9750,
+          "kind": "Send",
+          "decision": "passed"
+        },
+        {
+          "t": "10:12:09",
+          "from": "W-1226",
+          "to": "W-1125",
+          "amount": 9950,
+          "kind": "Send",
+          "decision": "declined"
+        }
+      ],
+      "scores": {
+        "rules": 0.84,
+        "model": 0.91,
+        "graph": 0.82,
+        "combined": 0.88
+      },
+      "hold": null
+    },
+    {
+      "id": "A-2285",
+      "type": "SIM SWAP",
+      "risk": 0.81,
+      "subject": "019•••7316",
+      "place": "Customer area: Gazipur",
+      "opened": "Today 10:15",
+      "source": "Local",
+      "target": "SIM-41P",
+      "confirmLabel": "Confirm SIM swap",
+      "stamp": "CONFIRMED SWAP",
+      "categories": [
+        "SIM-swap number",
+        "account takeover"
+      ],
+      "why": [
+        {
+          "text": "SIM replaced 52 minutes before login",
+          "detail": "operator signal"
+        },
+        {
+          "text": "Login from new device DV-9P1 in a different district"
+        },
+        {
+          "text": "PIN reset, then Tk 47,250 send to a 2-day-old wallet"
+        }
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "019•••7316",
+            "kind": "sim",
+            "x": 80,
+            "y": 180,
+            "label": "019•••7316"
+          },
+          {
+            "id": "SIM-41P",
+            "kind": "sim",
+            "x": 210,
+            "y": 90,
+            "label": "SIM-41P (new)"
+          },
+          {
+            "id": "W-3015",
+            "kind": "wallet",
+            "x": 230,
+            "y": 230,
+            "label": "W-3015"
+          },
+          {
+            "id": "DV-9P1",
+            "kind": "device",
+            "x": 380,
+            "y": 110,
+            "label": "DV-9P1 (new)"
+          },
+          {
+            "id": "W-3301",
+            "kind": "wallet",
+            "x": 400,
+            "y": 260,
+            "label": "W-3301"
+          },
+          {
+            "id": "C-w",
+            "kind": "wallet",
+            "x": 530,
+            "y": 190,
+            "label": "hmac:91c4…(C)",
+            "inst": "C"
+          }
+        ],
+        "edges": [
+          [
+            "019•••7316",
+            "SIM-41P"
+          ],
+          [
+            "019•••7316",
+            "W-3015"
+          ],
+          [
+            "SIM-41P",
+            "DV-9P1"
+          ],
+          [
+            "DV-9P1",
+            "W-3015"
+          ],
+          [
+            "W-3015",
+            "W-3301"
+          ],
+          [
+            "W-3301",
+            "C-w"
+          ]
+        ]
+      },
+      "timeline": [
+        {
+          "t": "09:23",
+          "text": "Operator: SIM replaced for 019•••7316"
+        },
+        {
+          "t": "10:11",
+          "text": "Login to W-3015 from DV-9P1 (Uttara)"
+        },
+        {
+          "t": "10:12",
+          "text": "PIN reset via OTP to the new SIM"
+        },
+        {
+          "t": "10:14",
+          "text": "Send Tk 47,250 to W-3301 · stepped up, no answer"
+        },
+        {
+          "t": "10:15",
+          "text": "Alert raised · risk 0.81"
+        }
+      ],
+      "transactions": [
+        {
+          "t": "10:14:03",
+          "from": "W-3015",
+          "to": "W-3301",
+          "amount": 47250,
+          "kind": "Send",
+          "decision": "stepped up"
+        },
+        {
+          "t": "10:16:40",
+          "from": "W-3015",
+          "to": "W-3301",
+          "amount": 18400,
+          "kind": "Send",
+          "decision": "declined"
+        }
+      ],
+      "scores": {
+        "rules": 0.88,
+        "model": 0.79,
+        "graph": 0.71,
+        "combined": 0.81
+      },
+      "hold": null
+    }
+  ]
+}

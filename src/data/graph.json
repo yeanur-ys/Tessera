@@ -1,0 +1,913 @@
+{
+  "width": 1120,
+  "height": 620,
+  "boxes": {
+    "A": {
+      "x": 20,
+      "y": 40,
+      "w": 400,
+      "h": 560,
+      "label": "INSTITUTION A (MFS) · YOU"
+    },
+    "B": {
+      "x": 460,
+      "y": 40,
+      "w": 300,
+      "h": 560,
+      "label": "INSTITUTION B (BANK)"
+    },
+    "C": {
+      "x": 800,
+      "y": 40,
+      "w": 300,
+      "h": 560,
+      "label": "INSTITUTION C (MFS)"
+    }
+  },
+  "nodes": [
+    {
+      "id": "W-1043",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-1043",
+      "flagged": true,
+      "area": "Jatrabari",
+      "opened": "29 Nov",
+      "note": "Flagged by Institution B (#8806)",
+      "local": {
+        "x": 326,
+        "y": 199
+      },
+      "network": {
+        "x": 515,
+        "y": 468
+      }
+    },
+    {
+      "id": "W-1077",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-1077",
+      "flagged": true,
+      "area": "Jatrabari",
+      "opened": "1 Dec",
+      "local": {
+        "x": 376,
+        "y": 274
+      },
+      "network": {
+        "x": 517,
+        "y": 328
+      }
+    },
+    {
+      "id": "W-1102",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-1102",
+      "flagged": true,
+      "area": "Jatrabari",
+      "opened": "2 Dec",
+      "local": {
+        "x": 192,
+        "y": 117
+      },
+      "network": {
+        "x": 280,
+        "y": 395
+      }
+    },
+    {
+      "id": "W-1118",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-1118",
+      "flagged": true,
+      "area": "Demra",
+      "opened": "2 Dec",
+      "local": {
+        "x": 169,
+        "y": 244
+      },
+      "network": {
+        "x": 275,
+        "y": 329
+      }
+    },
+    {
+      "id": "W-1125",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-1125",
+      "flagged": false,
+      "area": "Jatrabari",
+      "opened": "2 Dec",
+      "local": {
+        "x": 297,
+        "y": 90
+      },
+      "network": {
+        "x": 622,
+        "y": 381
+      }
+    },
+    {
+      "id": "W-1131",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-1131",
+      "flagged": false,
+      "area": "Sayedabad",
+      "opened": "14 Mar",
+      "local": {
+        "x": 311,
+        "y": 375
+      },
+      "network": {
+        "x": 635,
+        "y": 286
+      }
+    },
+    {
+      "id": "W-2207",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-2207",
+      "flagged": false,
+      "area": "Mirpur",
+      "opened": "8 Feb 2023",
+      "local": {
+        "x": 319,
+        "y": 506
+      },
+      "network": {
+        "x": 811,
+        "y": 221
+      }
+    },
+    {
+      "id": "W-2290",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-2290",
+      "flagged": false,
+      "area": "Mirpur",
+      "opened": "21 Jul 2024",
+      "local": {
+        "x": 234,
+        "y": 564
+      },
+      "network": {
+        "x": 951,
+        "y": 254
+      }
+    },
+    {
+      "id": "W-3015",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-3015",
+      "flagged": false,
+      "area": "Gazipur",
+      "opened": "3 Jan",
+      "local": {
+        "x": 97,
+        "y": 427
+      },
+      "network": {
+        "x": 1015,
+        "y": 383
+      }
+    },
+    {
+      "id": "W-3022",
+      "kind": "wallet",
+      "inst": "A",
+      "label": "W-3022",
+      "flagged": false,
+      "area": "Gazipur",
+      "opened": "11 Sep 2024",
+      "local": {
+        "x": 60,
+        "y": 331
+      },
+      "network": {
+        "x": 960,
+        "y": 446
+      }
+    },
+    {
+      "id": "AG-Z-221",
+      "kind": "agent",
+      "inst": "A",
+      "label": "AG-Z-221",
+      "flagged": true,
+      "area": "Jatrabari",
+      "note": "41 cash-outs in 3 h (usual: 4)",
+      "local": {
+        "x": 265,
+        "y": 231
+      },
+      "network": {
+        "x": 433,
+        "y": 358
+      }
+    },
+    {
+      "id": "AG-M-104",
+      "kind": "agent",
+      "inst": "A",
+      "label": "AG-M-104",
+      "flagged": false,
+      "area": "Mirpur 10",
+      "local": {
+        "x": 255,
+        "y": 474
+      },
+      "network": {
+        "x": 942,
+        "y": 198
+      }
+    },
+    {
+      "id": "DV-7Q3",
+      "kind": "device",
+      "inst": "A",
+      "label": "DV-7Q3",
+      "flagged": true,
+      "note": "12 wallets in 24 h",
+      "local": {
+        "x": 380,
+        "y": 145
+      },
+      "network": {
+        "x": 565,
+        "y": 419
+      }
+    },
+    {
+      "id": "DV-2K9",
+      "kind": "device",
+      "inst": "A",
+      "label": "DV-2K9",
+      "flagged": false,
+      "local": {
+        "x": 151,
+        "y": 518
+      },
+      "network": {
+        "x": 1020,
+        "y": 315
+      }
+    },
+    {
+      "id": "SIM-88K",
+      "kind": "sim",
+      "inst": "A",
+      "label": "SIM-88K",
+      "flagged": true,
+      "note": "New SIM, 6 days old",
+      "local": {
+        "x": 119,
+        "y": 148
+      },
+      "network": {
+        "x": 147,
+        "y": 406
+      }
+    },
+    {
+      "id": "b-acct-1",
+      "kind": "wallet",
+      "inst": "B",
+      "label": "B·hmac:2f47…",
+      "flagged": true,
+      "local": {
+        "x": 588,
+        "y": 564
+      },
+      "network": {
+        "x": 417,
+        "y": 516
+      }
+    },
+    {
+      "id": "b-acct-2",
+      "kind": "wallet",
+      "inst": "B",
+      "label": "B·hmac:02b4…",
+      "flagged": true,
+      "local": {
+        "x": 604,
+        "y": 394
+      },
+      "network": {
+        "x": 392,
+        "y": 277
+      }
+    },
+    {
+      "id": "b-acct-3",
+      "kind": "wallet",
+      "inst": "B",
+      "label": "B·hmac:69b7…",
+      "flagged": true,
+      "local": {
+        "x": 706,
+        "y": 531
+      },
+      "network": {
+        "x": 318,
+        "y": 480
+      }
+    },
+    {
+      "id": "b-acct-4",
+      "kind": "wallet",
+      "inst": "B",
+      "label": "B·hmac:c5ec…",
+      "flagged": false,
+      "local": {
+        "x": 599,
+        "y": 208
+      },
+      "network": {
+        "x": 379,
+        "y": 155
+      }
+    },
+    {
+      "id": "b-acct-5",
+      "kind": "wallet",
+      "inst": "B",
+      "label": "B·hmac:4929…",
+      "flagged": false,
+      "local": {
+        "x": 631,
+        "y": 90
+      },
+      "network": {
+        "x": 291,
+        "y": 98
+      }
+    },
+    {
+      "id": "b-acct-6",
+      "kind": "wallet",
+      "inst": "B",
+      "label": "B·hmac:3acb…",
+      "flagged": false,
+      "local": {
+        "x": 654,
+        "y": 275
+      },
+      "network": {
+        "x": 779,
+        "y": 138
+      }
+    },
+    {
+      "id": "b-acct-7",
+      "kind": "wallet",
+      "inst": "B",
+      "label": "B·hmac:2125…",
+      "flagged": false,
+      "local": {
+        "x": 557,
+        "y": 310
+      },
+      "network": {
+        "x": 684,
+        "y": 82
+      }
+    },
+    {
+      "id": "b-dev-1",
+      "kind": "device",
+      "inst": "B",
+      "label": "B·hmac:e779…",
+      "flagged": true,
+      "local": {
+        "x": 635,
+        "y": 555
+      },
+      "network": {
+        "x": 422,
+        "y": 418
+      }
+    },
+    {
+      "id": "b-dev-2",
+      "kind": "device",
+      "inst": "B",
+      "label": "B·hmac:cc8e…",
+      "flagged": false,
+      "local": {
+        "x": 572,
+        "y": 97
+      },
+      "network": {
+        "x": 397,
+        "y": 80
+      }
+    },
+    {
+      "id": "b-sim-1",
+      "kind": "sim",
+      "inst": "B",
+      "label": "B·hmac:c1fc…",
+      "flagged": true,
+      "local": {
+        "x": 662,
+        "y": 479
+      },
+      "network": {
+        "x": 238,
+        "y": 506
+      }
+    },
+    {
+      "id": "b-sim-2",
+      "kind": "sim",
+      "inst": "B",
+      "label": "B·hmac:9d6a…",
+      "flagged": false,
+      "local": {
+        "x": 500,
+        "y": 367
+      },
+      "network": {
+        "x": 590,
+        "y": 117
+      }
+    },
+    {
+      "id": "b-acct-8",
+      "kind": "wallet",
+      "inst": "B",
+      "label": "B·hmac:c967…",
+      "flagged": false,
+      "local": {
+        "x": 720,
+        "y": 251
+      },
+      "network": {
+        "x": 863,
+        "y": 97
+      }
+    },
+    {
+      "id": "c-w-1",
+      "kind": "wallet",
+      "inst": "C",
+      "label": "C·hmac:c39f…",
+      "flagged": true,
+      "local": {
+        "x": 973,
+        "y": 90
+      },
+      "network": {
+        "x": 205,
+        "y": 431
+      }
+    },
+    {
+      "id": "c-w-2",
+      "kind": "wallet",
+      "inst": "C",
+      "label": "C·hmac:4001…",
+      "flagged": true,
+      "local": {
+        "x": 1035,
+        "y": 313
+      },
+      "network": {
+        "x": 223,
+        "y": 263
+      }
+    },
+    {
+      "id": "c-w-3",
+      "kind": "wallet",
+      "inst": "C",
+      "label": "C·hmac:53b3…",
+      "flagged": false,
+      "local": {
+        "x": 1060,
+        "y": 229
+      },
+      "network": {
+        "x": 100,
+        "y": 260
+      }
+    },
+    {
+      "id": "c-w-4",
+      "kind": "wallet",
+      "inst": "C",
+      "label": "C·hmac:3d9f…",
+      "flagged": false,
+      "local": {
+        "x": 900,
+        "y": 184
+      },
+      "network": {
+        "x": 775,
+        "y": 304
+      }
+    },
+    {
+      "id": "c-w-5",
+      "kind": "wallet",
+      "inst": "C",
+      "label": "C·hmac:6484…",
+      "flagged": false,
+      "local": {
+        "x": 840,
+        "y": 342
+      },
+      "network": {
+        "x": 494,
+        "y": 187
+      }
+    },
+    {
+      "id": "c-w-6",
+      "kind": "wallet",
+      "inst": "C",
+      "label": "C·hmac:2f6f…",
+      "flagged": false,
+      "local": {
+        "x": 960,
+        "y": 407
+      },
+      "network": {
+        "x": 842,
+        "y": 464
+      }
+    },
+    {
+      "id": "c-w-7",
+      "kind": "wallet",
+      "inst": "C",
+      "label": "C·hmac:cac2…",
+      "flagged": false,
+      "local": {
+        "x": 995,
+        "y": 503
+      },
+      "network": {
+        "x": 778,
+        "y": 525
+      }
+    },
+    {
+      "id": "c-ag-1",
+      "kind": "agent",
+      "inst": "C",
+      "label": "C·hmac:3ac4…",
+      "flagged": true,
+      "local": {
+        "x": 1010,
+        "y": 190
+      },
+      "network": {
+        "x": 192,
+        "y": 329
+      }
+    },
+    {
+      "id": "c-ag-2",
+      "kind": "agent",
+      "inst": "C",
+      "label": "C·hmac:c812…",
+      "flagged": false,
+      "local": {
+        "x": 848,
+        "y": 217
+      },
+      "network": {
+        "x": 652,
+        "y": 223
+      }
+    },
+    {
+      "id": "c-dev-1",
+      "kind": "device",
+      "inst": "C",
+      "label": "C·hmac:6d9c…",
+      "flagged": false,
+      "local": {
+        "x": 930,
+        "y": 297
+      },
+      "network": {
+        "x": 824,
+        "y": 385
+      }
+    },
+    {
+      "id": "c-sim-1",
+      "kind": "sim",
+      "inst": "C",
+      "label": "C·hmac:e7e4…",
+      "flagged": false,
+      "local": {
+        "x": 948,
+        "y": 564
+      },
+      "network": {
+        "x": 681,
+        "y": 564
+      }
+    },
+    {
+      "id": "c-w-8",
+      "kind": "wallet",
+      "inst": "C",
+      "label": "C·hmac:5b50…",
+      "flagged": false,
+      "local": {
+        "x": 857,
+        "y": 455
+      },
+      "network": {
+        "x": 309,
+        "y": 181
+      }
+    }
+  ],
+  "edges": [
+    {
+      "s": "W-1043",
+      "t": "AG-Z-221",
+      "kind": "cash-out"
+    },
+    {
+      "s": "W-1077",
+      "t": "AG-Z-221",
+      "kind": "cash-out"
+    },
+    {
+      "s": "W-1102",
+      "t": "AG-Z-221",
+      "kind": "cash-out"
+    },
+    {
+      "s": "W-1118",
+      "t": "AG-Z-221",
+      "kind": "cash-out"
+    },
+    {
+      "s": "W-1125",
+      "t": "AG-Z-221",
+      "kind": "cash-out"
+    },
+    {
+      "s": "W-1043",
+      "t": "DV-7Q3",
+      "kind": "device"
+    },
+    {
+      "s": "W-1077",
+      "t": "DV-7Q3",
+      "kind": "device"
+    },
+    {
+      "s": "W-1125",
+      "t": "DV-7Q3",
+      "kind": "device"
+    },
+    {
+      "s": "W-1102",
+      "t": "SIM-88K",
+      "kind": "sim"
+    },
+    {
+      "s": "W-1118",
+      "t": "SIM-88K",
+      "kind": "sim"
+    },
+    {
+      "s": "W-1131",
+      "t": "AG-Z-221",
+      "kind": "cash-out"
+    },
+    {
+      "s": "W-2207",
+      "t": "AG-M-104",
+      "kind": "cash-out"
+    },
+    {
+      "s": "W-2290",
+      "t": "AG-M-104",
+      "kind": "cash-out"
+    },
+    {
+      "s": "W-2207",
+      "t": "W-2290",
+      "kind": "transfer"
+    },
+    {
+      "s": "W-2290",
+      "t": "DV-2K9",
+      "kind": "device"
+    },
+    {
+      "s": "W-3015",
+      "t": "W-3022",
+      "kind": "transfer"
+    },
+    {
+      "s": "W-3015",
+      "t": "DV-2K9",
+      "kind": "device"
+    },
+    {
+      "s": "W-1131",
+      "t": "W-2207",
+      "kind": "transfer"
+    },
+    {
+      "s": "b-acct-1",
+      "t": "b-dev-1",
+      "kind": "device"
+    },
+    {
+      "s": "b-acct-2",
+      "t": "b-dev-1",
+      "kind": "device"
+    },
+    {
+      "s": "b-acct-3",
+      "t": "b-dev-1",
+      "kind": "device"
+    },
+    {
+      "s": "b-acct-1",
+      "t": "b-sim-1",
+      "kind": "sim"
+    },
+    {
+      "s": "b-acct-3",
+      "t": "b-sim-1",
+      "kind": "sim"
+    },
+    {
+      "s": "b-acct-4",
+      "t": "b-dev-2",
+      "kind": "device"
+    },
+    {
+      "s": "b-acct-5",
+      "t": "b-dev-2",
+      "kind": "device"
+    },
+    {
+      "s": "b-acct-6",
+      "t": "b-acct-7",
+      "kind": "transfer"
+    },
+    {
+      "s": "b-acct-4",
+      "t": "b-acct-5",
+      "kind": "transfer"
+    },
+    {
+      "s": "b-acct-7",
+      "t": "b-sim-2",
+      "kind": "sim"
+    },
+    {
+      "s": "b-acct-8",
+      "t": "b-acct-6",
+      "kind": "transfer"
+    },
+    {
+      "s": "b-acct-2",
+      "t": "b-acct-4",
+      "kind": "transfer"
+    },
+    {
+      "s": "c-w-1",
+      "t": "c-ag-1",
+      "kind": "cash-out"
+    },
+    {
+      "s": "c-w-2",
+      "t": "c-ag-1",
+      "kind": "cash-out"
+    },
+    {
+      "s": "c-w-3",
+      "t": "c-ag-1",
+      "kind": "cash-out"
+    },
+    {
+      "s": "c-w-4",
+      "t": "c-ag-2",
+      "kind": "cash-out"
+    },
+    {
+      "s": "c-w-5",
+      "t": "c-ag-2",
+      "kind": "cash-out"
+    },
+    {
+      "s": "c-w-6",
+      "t": "c-w-7",
+      "kind": "transfer"
+    },
+    {
+      "s": "c-w-4",
+      "t": "c-dev-1",
+      "kind": "device"
+    },
+    {
+      "s": "c-w-6",
+      "t": "c-dev-1",
+      "kind": "device"
+    },
+    {
+      "s": "c-w-7",
+      "t": "c-sim-1",
+      "kind": "sim"
+    },
+    {
+      "s": "c-w-8",
+      "t": "c-w-5",
+      "kind": "transfer"
+    },
+    {
+      "s": "c-w-2",
+      "t": "c-w-3",
+      "kind": "transfer"
+    },
+    {
+      "s": "W-1043",
+      "t": "b-acct-1",
+      "kind": "transfer",
+      "cross": true
+    },
+    {
+      "s": "W-1077",
+      "t": "b-acct-2",
+      "kind": "transfer",
+      "cross": true
+    },
+    {
+      "s": "DV-7Q3",
+      "t": "b-dev-1",
+      "kind": "same device",
+      "cross": true
+    },
+    {
+      "s": "SIM-88K",
+      "t": "b-sim-1",
+      "kind": "same SIM",
+      "cross": true
+    },
+    {
+      "s": "b-acct-3",
+      "t": "c-w-1",
+      "kind": "transfer",
+      "cross": true
+    },
+    {
+      "s": "b-acct-2",
+      "t": "c-w-2",
+      "kind": "transfer",
+      "cross": true
+    },
+    {
+      "s": "W-1102",
+      "t": "c-w-1",
+      "kind": "transfer",
+      "cross": true
+    },
+    {
+      "s": "AG-Z-221",
+      "t": "c-ag-1",
+      "kind": "same agent",
+      "cross": true
+    },
+    {
+      "s": "W-1118",
+      "t": "c-w-2",
+      "kind": "transfer",
+      "cross": true
+    },
+    {
+      "s": "W-2207",
+      "t": "b-acct-6",
+      "kind": "transfer",
+      "cross": true
+    },
+    {
+      "s": "W-3022",
+      "t": "c-w-6",
+      "kind": "transfer",
+      "cross": true
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "height": 8811,
+  "entries": [
+    {
+      "no": 8811,
+      "subject": "hmac:494f…e571",
+      "category": "device farm",
+      "conf": "med",
+      "by": "C",
+      "time": "09:58",
+      "seals": [
+        "C"
+      ],
+      "status": "awaiting",
+      "prev": "0x2696ddb8fc87caff69d02b49140d41a8",
+      "hash": "0xa86a5796f0e14e4733bfb41afcf70c0a"
+    },
+    {
+      "no": 8810,
+      "subject": "hmac:1cdb…803a",
+      "category": "fake care no.",
+      "conf": "high",
+      "by": "A",
+      "time": "09:12",
+      "seals": [
+        "A"
+      ],
+      "status": "awaiting",
+      "prev": "0xd58cd73f163ce6d4be91e614655678dc",
+      "hash": "0x2696ddb8fc87caff69d02b49140d41a8"
+    },
+    {
+      "no": 8809,
+      "subject": "hmac:72f2…eb01",
+      "category": "mule wallet",
+      "conf": "high",
+      "by": "B",
+      "time": "08:47",
+      "seals": [
+        "B"
+      ],
+      "status": "awaiting",
+      "prev": "0xa5a22c2ba507671029fbaafac2e72884",
+      "hash": "0xd58cd73f163ce6d4be91e614655678dc"
+    },
+    {
+      "no": 8808,
+      "subject": "hmac:d8e3…f0f1",
+      "category": "prize-lure sender",
+      "conf": "high",
+      "by": "C",
+      "time": "Yest.",
+      "seals": [
+        "C",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0xa93054b82106989e5901061a3eef54bf",
+      "hash": "0xa5a22c2ba507671029fbaafac2e72884"
+    },
+    {
+      "no": 8807,
+      "subject": "hmac:b0dd…d77a",
+      "category": "account takeover",
+      "conf": "med",
+      "by": "A",
+      "time": "Yest.",
+      "seals": [
+        "A"
+      ],
+      "status": "active",
+      "prev": "0x69878491cd27e9f35998a01e5a820cb0",
+      "hash": "0xa93054b82106989e5901061a3eef54bf"
+    },
+    {
+      "no": 8806,
+      "subject": "hmac:9963…78c2",
+      "category": "mule wallet",
+      "conf": "high",
+      "by": "B",
+      "time": "Yest.",
+      "seals": [
+        "B"
+      ],
+      "status": "awaiting",
+      "prev": "0xe3a71b0e5190e4fffe26245f7b385abf",
+      "hash": "0x69878491cd27e9f35998a01e5a820cb0"
+    },
+    {
+      "no": 8805,
+      "subject": "hmac:3d51…1e1c",
+      "category": "SIM-swap number",
+      "conf": "high",
+      "by": "C",
+      "time": "2 Dec",
+      "seals": [
+        "C",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0x4fd9967efc237e32d55e2c2f9fd5ffef",
+      "hash": "0xe3a71b0e5190e4fffe26245f7b385abf"
+    },
+    {
+      "no": 8804,
+      "subject": "hmac:e9d8…2161",
+      "category": "parcel-fee sender",
+      "conf": "med",
+      "by": "B",
+      "time": "2 Dec",
+      "seals": [
+        "B"
+      ],
+      "status": "active",
+      "prev": "0x6742979ed412cd4b90a2e7c9af34bb97",
+      "hash": "0x4fd9967efc237e32d55e2c2f9fd5ffef"
+    },
+    {
+      "no": 8803,
+      "subject": "hmac:2099…1fea",
+      "category": "mule wallet",
+      "conf": "high",
+      "by": "A",
+      "time": "2 Dec",
+      "seals": [
+        "A",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0xbfc152d9dd62b923d4802fe2ee749d01",
+      "hash": "0x6742979ed412cd4b90a2e7c9af34bb97"
+    },
+    {
+      "no": 8802,
+      "subject": "hmac:2d1b…8b04",
+      "category": "fake care no.",
+      "conf": "high",
+      "by": "C",
+      "time": "1 Dec",
+      "seals": [
+        "C",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0xd8a0a0ad8127ba8cfc7ef9ab09caa7ac",
+      "hash": "0xbfc152d9dd62b923d4802fe2ee749d01"
+    },
+    {
+      "no": 8801,
+      "subject": "hmac:a7c3…7ec3",
+      "category": "retraction",
+      "conf": "—",
+      "by": "R",
+      "time": "1 Dec",
+      "seals": [
+        "R"
+      ],
+      "status": "retraction",
+      "prev": "0x947971b57e8185ce75fbf01b5254a816",
+      "hash": "0xd8a0a0ad8127ba8cfc7ef9ab09caa7ac",
+      "retracts": 8790
+    },
+    {
+      "no": 8800,
+      "subject": "hmac:e5ce…5884",
+      "category": "device farm",
+      "conf": "med",
+      "by": "A",
+      "time": "1 Dec",
+      "seals": [
+        "A"
+      ],
+      "status": "active",
+      "prev": "0xa65efa0e80720e654ecc16eb6ca5cf56",
+      "hash": "0x947971b57e8185ce75fbf01b5254a816"
+    },
+    {
+      "no": 8799,
+      "subject": "hmac:74b0…e360",
+      "category": "mule wallet",
+      "conf": "high",
+      "by": "B",
+      "time": "1 Dec",
+      "seals": [
+        "B",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0xdf6273076ef31c24cb84534a64f79cd8",
+      "hash": "0xa65efa0e80720e654ecc16eb6ca5cf56"
+    },
+    {
+      "no": 8798,
+      "subject": "hmac:5ae8…9fa1",
+      "category": "job-lure sender",
+      "conf": "med",
+      "by": "B",
+      "time": "1 Dec",
+      "seals": [
+        "B"
+      ],
+      "status": "active",
+      "prev": "0xee32f2c279d477b6d78dc571ece6f007",
+      "hash": "0xdf6273076ef31c24cb84534a64f79cd8"
+    },
+    {
+      "no": 8797,
+      "subject": "hmac:82a1…3d87",
+      "category": "prize-lure sender",
+      "conf": "high",
+      "by": "A",
+      "time": "30 Nov",
+      "seals": [
+        "A",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0x8d834d90e70c62102643c908d101745f",
+      "hash": "0xee32f2c279d477b6d78dc571ece6f007"
+    },
+    {
+      "no": 8796,
+      "subject": "hmac:d41c…3a07",
+      "category": "mule wallet",
+      "conf": "med",
+      "by": "C",
+      "time": "30 Nov",
+      "seals": [
+        "C"
+      ],
+      "status": "active",
+      "prev": "0x0c8582003c1f01382ecde5a461775ef0",
+      "hash": "0x8d834d90e70c62102643c908d101745f"
+    },
+    {
+      "no": 8795,
+      "subject": "hmac:9567…5765",
+      "category": "agent ring",
+      "conf": "high",
+      "by": "A",
+      "time": "30 Nov",
+      "seals": [
+        "A",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0xafe894c7e742c26ee8ee5cea7aef616e",
+      "hash": "0x0c8582003c1f01382ecde5a461775ef0"
+    },
+    {
+      "no": 8794,
+      "subject": "hmac:4030…e556",
+      "category": "mule wallet",
+      "conf": "high",
+      "by": "C",
+      "time": "29 Nov",
+      "seals": [
+        "C",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0xb4990ba12f24b4ed09be81a3a9a81832",
+      "hash": "0xafe894c7e742c26ee8ee5cea7aef616e"
+    },
+    {
+      "no": 8793,
+      "subject": "hmac:e517…8f31",
+      "category": "SIM-swap number",
+      "conf": "high",
+      "by": "B",
+      "time": "29 Nov",
+      "seals": [
+        "B",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0x8b6095809329e017cc295791c7687d20",
+      "hash": "0xb4990ba12f24b4ed09be81a3a9a81832"
+    },
+    {
+      "no": 8792,
+      "subject": "hmac:bcd0…a70d",
+      "category": "mule wallet",
+      "conf": "med",
+      "by": "A",
+      "time": "29 Nov",
+      "seals": [
+        "A"
+      ],
+      "status": "active",
+      "prev": "0x8b3d5ab1ecf9ed3ba18c5c3fa1df7f0e",
+      "hash": "0x8b6095809329e017cc295791c7687d20"
+    },
+    {
+      "no": 8791,
+      "subject": "hmac:4561…be0a",
+      "category": "device farm",
+      "conf": "high",
+      "by": "C",
+      "time": "28 Nov",
+      "seals": [
+        "C",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0xca2a54a45f75d6c0bc415c5643d93ad8",
+      "hash": "0x8b3d5ab1ecf9ed3ba18c5c3fa1df7f0e"
+    },
+    {
+      "no": 8790,
+      "subject": "hmac:ace0…955d",
+      "category": "fake care no.",
+      "conf": "high",
+      "by": "B",
+      "time": "28 Nov",
+      "seals": [
+        "B",
+        "R"
+      ],
+      "status": "retracted",
+      "prev": "0xf07789251708e64377c1b08c5d40d857",
+      "hash": "0xca2a54a45f75d6c0bc415c5643d93ad8",
+      "retractedBy": 8801
+    },
+    {
+      "no": 8789,
+      "subject": "hmac:9f9e…7a38",
+      "category": "prize-lure sender",
+      "conf": "med",
+      "by": "C",
+      "time": "28 Nov",
+      "seals": [
+        "C"
+      ],
+      "status": "active",
+      "prev": "0x11f80ecf15c8df9970ffef3a18cec2e1",
+      "hash": "0xf07789251708e64377c1b08c5d40d857"
+    },
+    {
+      "no": 8788,
+      "subject": "hmac:40f2…bc49",
+      "category": "fake care no.",
+      "conf": "high",
+      "by": "B",
+      "time": "27 Nov",
+      "seals": [
+        "B",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0xe464790332c114189bb1f1ed750dec31",
+      "hash": "0x11f80ecf15c8df9970ffef3a18cec2e1"
+    },
+    {
+      "no": 8787,
+      "subject": "hmac:fd60…b995",
+      "category": "mule wallet",
+      "conf": "high",
+      "by": "A",
+      "time": "27 Nov",
+      "seals": [
+        "A",
+        "R"
+      ],
+      "status": "active",
+      "prev": "0xb2a0fa92e6ea1baff7fd8737007570d2",
+      "hash": "0xe464790332c114189bb1f1ed750dec31"
+    }
+  ]
+}

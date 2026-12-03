@@ -1,0 +1,8 @@
+{
+  "presets": [
+    { "number": "017•••4821", "digits": "4821", "institutions": 3, "since": "12 Nov", "category": "fake customer care", "reports": 214 },
+    { "number": "019•••2207", "digits": "2207", "institutions": 2, "since": "28 Nov", "category": "SIM-swap pretext", "reports": 61 },
+    { "number": "018•••2140", "digits": "2140", "institutions": 1, "since": "1 Dec", "category": "parcel-fee lure", "reports": 9 },
+    { "number": "015•••6093", "digits": "6093", "institutions": 0, "since": null, "category": null, "reports": 0 }
+  ]
+}

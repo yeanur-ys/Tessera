@@ -1,0 +1,332 @@
+{
+  "events": [
+    {
+      "id": "ev-41",
+      "time": "03 Dec 10:31:07",
+      "actor": "Institution A · analyst ra-07",
+      "action": "hold expired",
+      "subject": "H-306",
+      "detail": "Time-box ended; Tk 22,900 released"
+    },
+    {
+      "id": "ev-40",
+      "time": "03 Dec 09:58:44",
+      "actor": "Institution C · analyst cs-02",
+      "action": "flag",
+      "subject": "#8811",
+      "detail": "device farm · med"
+    },
+    {
+      "id": "ev-39",
+      "time": "03 Dec 09:40:12",
+      "actor": "System",
+      "action": "model round",
+      "subject": "round 16",
+      "detail": "3 of 3 updates aggregated · global v16"
+    },
+    {
+      "id": "ev-38",
+      "time": "03 Dec 09:12:30",
+      "actor": "Institution A · analyst ra-03",
+      "action": "flag",
+      "subject": "#8810",
+      "detail": "fake care no. · high"
+    },
+    {
+      "id": "ev-37",
+      "time": "03 Dec 09:05:51",
+      "actor": "Institution A · support",
+      "action": "dispute filed",
+      "subject": "D-119",
+      "detail": "against #8803"
+    },
+    {
+      "id": "ev-36",
+      "time": "03 Dec 08:47:19",
+      "actor": "Institution B · analyst bk-11",
+      "action": "flag",
+      "subject": "#8809",
+      "detail": "mule wallet · high"
+    },
+    {
+      "id": "ev-35",
+      "time": "03 Dec 08:20:02",
+      "actor": "Institution B · analyst bk-11",
+      "action": "hold sent",
+      "subject": "H-312",
+      "detail": "Tk 2,49,750 · to C"
+    },
+    {
+      "id": "ev-34",
+      "time": "03 Dec 08:19:58",
+      "actor": "Institution C · system",
+      "action": "hold accepted",
+      "subject": "H-312",
+      "detail": "held before cash-out"
+    },
+    {
+      "id": "ev-33",
+      "time": "03 Dec 07:55:40",
+      "actor": "Institution C · analyst cs-02",
+      "action": "hold sent",
+      "subject": "H-309",
+      "detail": "Tk 47,550 · to A"
+    },
+    {
+      "id": "ev-32",
+      "time": "03 Dec 07:55:43",
+      "actor": "Institution A · system",
+      "action": "hold accepted",
+      "subject": "H-309",
+      "detail": "held"
+    },
+    {
+      "id": "ev-31",
+      "time": "02 Dec 22:14:09",
+      "actor": "Regulator · officer bb-02",
+      "action": "co-sign",
+      "subject": "#8808",
+      "detail": "prize-lure sender"
+    },
+    {
+      "id": "ev-30",
+      "time": "02 Dec 21:40:31",
+      "actor": "Institution C · analyst cs-05",
+      "action": "flag",
+      "subject": "#8808",
+      "detail": "prize-lure sender · high"
+    },
+    {
+      "id": "ev-29",
+      "time": "02 Dec 20:03:12",
+      "actor": "Institution A · analyst ra-07",
+      "action": "flag",
+      "subject": "#8807",
+      "detail": "account takeover · med"
+    },
+    {
+      "id": "ev-28",
+      "time": "02 Dec 18:27:44",
+      "actor": "Institution B · analyst bk-04",
+      "action": "flag",
+      "subject": "#8806",
+      "detail": "mule wallet · high"
+    },
+    {
+      "id": "ev-27",
+      "time": "02 Dec 16:40:15",
+      "actor": "Institution C · support",
+      "action": "dispute filed",
+      "subject": "D-118",
+      "detail": "against #8796"
+    },
+    {
+      "id": "ev-26",
+      "time": "02 Dec 15:10:02",
+      "actor": "System",
+      "action": "model round",
+      "subject": "round 15",
+      "detail": "3 of 3 updates aggregated · global v15"
+    },
+    {
+      "id": "ev-25",
+      "time": "02 Dec 14:52:37",
+      "actor": "Regulator · officer bb-05",
+      "action": "co-sign",
+      "subject": "#8805",
+      "detail": "SIM-swap number"
+    },
+    {
+      "id": "ev-24",
+      "time": "02 Dec 14:31:20",
+      "actor": "Institution C · analyst cs-05",
+      "action": "flag",
+      "subject": "#8805",
+      "detail": "SIM-swap number · high"
+    },
+    {
+      "id": "ev-23",
+      "time": "02 Dec 12:08:56",
+      "actor": "Institution B · analyst bk-04",
+      "action": "flag",
+      "subject": "#8804",
+      "detail": "parcel-fee sender · med"
+    },
+    {
+      "id": "ev-22",
+      "time": "02 Dec 11:46:03",
+      "actor": "Regulator · officer bb-02",
+      "action": "co-sign",
+      "subject": "#8803",
+      "detail": "mule wallet"
+    },
+    {
+      "id": "ev-21",
+      "time": "02 Dec 11:02:41",
+      "actor": "Institution A · analyst ra-03",
+      "action": "flag",
+      "subject": "#8803",
+      "detail": "mule wallet · high"
+    },
+    {
+      "id": "ev-20",
+      "time": "02 Dec 10:12:18",
+      "actor": "Institution A · analyst ra-03",
+      "action": "hold expired",
+      "subject": "H-301",
+      "detail": "Time-box ended; Tk 38,600 released"
+    },
+    {
+      "id": "ev-19",
+      "time": "02 Dec 09:47:55",
+      "actor": "Regulator · officer bb-02",
+      "action": "co-sign",
+      "subject": "#8802",
+      "detail": "fake care no."
+    },
+    {
+      "id": "ev-18",
+      "time": "01 Dec 23:19:30",
+      "actor": "Institution C · analyst cs-02",
+      "action": "flag",
+      "subject": "#8802",
+      "detail": "fake care no. · high"
+    },
+    {
+      "id": "ev-17",
+      "time": "01 Dec 19:44:12",
+      "actor": "Regulator · officer bb-05",
+      "action": "retract",
+      "subject": "#8790",
+      "detail": "Retraction #8801: number reassigned by operator"
+    },
+    {
+      "id": "ev-16",
+      "time": "01 Dec 15:30:00",
+      "actor": "System",
+      "action": "model round",
+      "subject": "round 14",
+      "detail": "3 of 3 updates aggregated · global v14"
+    },
+    {
+      "id": "ev-15",
+      "time": "01 Dec 14:15:27",
+      "actor": "Institution A · analyst ra-07",
+      "action": "flag",
+      "subject": "#8800",
+      "detail": "device farm · med"
+    },
+    {
+      "id": "ev-14",
+      "time": "01 Dec 12:18:40",
+      "actor": "Institution A · support",
+      "action": "dispute filed",
+      "subject": "D-116",
+      "detail": "against #8800"
+    },
+    {
+      "id": "ev-13",
+      "time": "01 Dec 11:02:33",
+      "actor": "Regulator · officer bb-02",
+      "action": "co-sign",
+      "subject": "#8799",
+      "detail": "mule wallet"
+    },
+    {
+      "id": "ev-12",
+      "time": "01 Dec 10:41:05",
+      "actor": "Institution B · analyst bk-11",
+      "action": "flag",
+      "subject": "#8799",
+      "detail": "mule wallet · high"
+    },
+    {
+      "id": "ev-11",
+      "time": "01 Dec 09:20:44",
+      "actor": "Institution B · analyst bk-04",
+      "action": "flag",
+      "subject": "#8798",
+      "detail": "job-lure sender · med"
+    },
+    {
+      "id": "ev-10",
+      "time": "30 Nov 21:17:09",
+      "actor": "Regulator · officer bb-05",
+      "action": "co-sign",
+      "subject": "#8797",
+      "detail": "prize-lure sender"
+    },
+    {
+      "id": "ev-9",
+      "time": "30 Nov 20:55:12",
+      "actor": "Institution A · analyst ra-03",
+      "action": "flag",
+      "subject": "#8797",
+      "detail": "prize-lure sender · high"
+    },
+    {
+      "id": "ev-8",
+      "time": "30 Nov 17:31:58",
+      "actor": "Institution C · analyst cs-05",
+      "action": "flag",
+      "subject": "#8796",
+      "detail": "mule wallet · med"
+    },
+    {
+      "id": "ev-7",
+      "time": "30 Nov 13:04:26",
+      "actor": "Regulator · officer bb-02",
+      "action": "co-sign",
+      "subject": "#8795",
+      "detail": "agent ring"
+    },
+    {
+      "id": "ev-6",
+      "time": "30 Nov 12:40:01",
+      "actor": "Institution A · analyst ra-07",
+      "action": "flag",
+      "subject": "#8795",
+      "detail": "agent ring · high"
+    },
+    {
+      "id": "ev-5",
+      "time": "30 Nov 12:41:15",
+      "actor": "Institution A · analyst ra-07",
+      "action": "hold sent",
+      "subject": "H-298",
+      "detail": "Tk 1,12,400 · to B, C"
+    },
+    {
+      "id": "ev-4",
+      "time": "30 Nov 12:41:19",
+      "actor": "Institution B · system",
+      "action": "hold accepted",
+      "subject": "H-298",
+      "detail": "held"
+    },
+    {
+      "id": "ev-3",
+      "time": "30 Nov 12:43:02",
+      "actor": "Institution C · system",
+      "action": "hold late",
+      "subject": "H-298",
+      "detail": "Tk 31,700 cashed out before hold"
+    },
+    {
+      "id": "ev-2",
+      "time": "29 Nov 18:30:22",
+      "actor": "Institution A · support",
+      "action": "dispute filed",
+      "subject": "D-112",
+      "detail": "against #8792"
+    },
+    {
+      "id": "ev-1",
+      "time": "29 Nov 22:02:47",
+      "actor": "Regulator · officer bb-05",
+      "action": "dispute upheld",
+      "subject": "D-112",
+      "detail": "Pattern matches mule behaviour"
+    }
+  ]
+}
