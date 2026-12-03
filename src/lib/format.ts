@@ -37,19 +37,11 @@ export function tkShort(n: number, digits = 2): string {
   return `Tk${THIN}${lakhCrore(n, digits)}`;
 }
 
-export function pct(n: number, digits = 0): string {
-  return `${n.toFixed(digits)}%`;
-}
-
 export function ageLabel(min: number): string {
   if (min < 1) return "now";
   if (min < 60) return `${min}m`;
   const h = Math.floor(min / 60);
   return `${h}h`;
-}
-
-export function clock(d = new Date()): string {
-  return d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
 }
 
 export const cn = (...xs: (string | false | null | undefined)[]) => xs.filter(Boolean).join(" ");

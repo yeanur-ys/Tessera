@@ -28,6 +28,21 @@ npm run build      # static export to ./out
 
 The **Tasks** button in the top bar lists what to try per role; items tick themselves. Demo progress is kept in the visitor's browser only (localStorage) and can be reset from the Tasks drawer.
 
+## Logo files
+
+In `public/brand/` (also served at `/brand/…` on the deployed site):
+
+| File | Use |
+|---|---|
+| `tessera-mark.svg`, `tessera-mark-1024.png` | The 3×3 mark, transparent background |
+| `tessera-mark-paper.svg`, `tessera-mark-paper-1024.png` | Mark on a cream tile (app icon, avatars) |
+| `tessera-mark-white.svg` | Mark for dark backgrounds |
+| `tessera-wordmark.svg` / `.png` | Mark + "tessera" |
+| `tessera-lockup.svg` / `.png` | Mark + wordmark + FEDERATED FRAUD DEFENSE |
+| `tessera-lockup-paper.png` | Lockup on cream with padding (slides, docs) |
+
+The wordmark and lockup SVGs embed their fonts, so they render correctly in browsers. Design tools may not load embedded fonts; use the PNGs there. The favicon is `src/app/icon.svg` and the social preview is `src/app/opengraph-image.png`.
+
 ## Structure
 
 ```

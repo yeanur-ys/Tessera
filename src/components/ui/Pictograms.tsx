@@ -6,25 +6,6 @@ import { useInViewOnce, useReducedMotion } from "@/motion/hooks";
 type P = { size?: number; className?: string };
 const sw = 1.5;
 
-export function Person({ size = 40, className }: P) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 40 40" className={className} fill="none" stroke="currentColor" strokeWidth={sw} aria-hidden>
-      <circle cx="20" cy="13" r="6" />
-      <path d="M8 34c0-7 5.4-11 12-11s12 4 12 11" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-export function Shop({ size = 40, className }: P) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 40 40" className={className} fill="none" stroke="currentColor" strokeWidth={sw} aria-hidden>
-      <path d="M4 15l4-7h24l4 7" strokeLinejoin="round" />
-      <path d="M4 15c0 2 2 3.5 4 3.5s4-1.5 4-3.5c0 2 2 3.5 4 3.5s4-1.5 4-3.5c0 2 2 3.5 4 3.5s4-1.5 4-3.5c0 2 2 3.5 4 3.5s4-1.5 4-3.5" />
-      <path d="M7 19v15h26V19M16 34v-9h8v9" />
-    </svg>
-  );
-}
-
 export function Bank({ size = 40, className, hatch = false }: P & { hatch?: boolean }) {
   return (
     <svg width={size} height={size} viewBox="0 0 40 40" className={className} fill="none" stroke="currentColor" strokeWidth={sw} aria-hidden>
@@ -49,16 +30,6 @@ export function Phone({ size = 40, className }: P) {
     <svg width={size} height={size} viewBox="0 0 40 40" className={className} fill="none" stroke="currentColor" strokeWidth={sw} aria-hidden>
       <rect x="11" y="4" width="18" height="32" rx="3" />
       <path d="M17 8h6M18 32h4" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-export function WalletPic({ size = 40, className }: P) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 40 40" className={className} fill="none" stroke="currentColor" strokeWidth={sw} aria-hidden>
-      <path d="M6 12h26a2 2 0 012 2v18a2 2 0 01-2 2H8a2 2 0 01-2-2V12zM6 12l20-6v6" strokeLinejoin="round" />
-      <rect x="24" y="19" width="10" height="7" rx="1.5" />
-      <circle cx="28" cy="22.5" r="1" fill="currentColor" />
     </svg>
   );
 }
