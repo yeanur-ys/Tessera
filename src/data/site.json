@@ -1,17 +1,34 @@
 {
-  "_note": "Replace the placeholders below before submitting: video, repo and team.",
-  "videoUrl": "https://www.youtube.com/",
-  "repoUrl": "https://github.com/",
+  "videoUrl": "https://www.youtube.com/watch?v=XFsnHDVHfYY",
+  "repoUrl": "https://github.com/yeanur-ys/Tessera",
   "team": [
-    { "name": "Team member 1", "uni": "University" },
-    { "name": "Team member 2", "uni": "University" },
-    { "name": "Team member 3", "uni": "University" },
-    { "name": "Team member 4", "uni": "University" }
+    {
+      "name": "MD. Yeanur Islam",
+      "uni": "BRAC University"
+    },
+    {
+      "name": "Ashfaq Khan Rafin",
+      "uni": "BRAC University"
+    },
+    {
+      "name": "Raiyan Bashar",
+      "uni": "BRAC University"
+    }
   ],
   "stats": [
-    { "value": "144M", "label": "registered MFS accounts" },
-    { "value": "81,423", "label": "fraud cases in 2025" },
-    { "value": "~1 in 10", "label": "taka reported lost was recovered" }
+    {
+      "value": "144M",
+      "label": "registered MFS accounts"
+    },
+    {
+      "value": "81,423",
+      "label": "fraud cases in 2025"
+    },
+    {
+      "value": "~1 in 10",
+      "label": "taka reported lost was recovered"
+    }
   ],
-  "sources": "SOURCES · Daily Star, Jan 2026 · Bangladesh Bank via The Observer"
+  "sources": "SOURCES · Daily Star, Jan 2026 · Bangladesh Bank via The Observer",
+  "siteUrl": "https://tessera-sepia-tau.vercel.app"
 }

@@ -66,7 +66,7 @@ export function SiteFooter() {
             <span>MIT license</span>
             <span className="t-label rounded-[2px] border border-ink px-2 py-[2px] text-ink">UI mockup · Round 1</span>
           </div>
-          <p className="t-small mt-4 text-ink-3">All names, numbers and messages on this site are illustrative. Institutions A, B and C are fictional.</p>
+          <p className="t-small mt-4 text-ink-3">All customers, wallets, numbers and messages in the demo are illustrative. Institutions A, B and C are fictional.</p>
         </div>
       </div>
     </footer>
